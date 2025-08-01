@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Novell Services Login </h1>
+
+    <form style="width: 50%;">
+
+   <label for="Uername">Username:</label> <br>
+   <input type="text">
+   <br>
+   <label for="pass">Password:</label> <br>
+   <input type="password">
+   <br>
+   <label for="city">City of: </label><br>
+   <input type="text">
+   <br>
+   <label for="Employment">Employment:</label> <br>
+   <input type="text">
+   <br>
+   <label for="web">Web server:</label> <br>
+   <select name="server" >
+    <option >-Choose a Server-</option>
+    <option value="1">Server1</option>
+    <option value="2">Server2</option>
+    <option value="3">Server3</option>
+    <option value="4">Server4</option>
+
+   </select> <br><br>
+
+    <label > Please specify your role</label> <br>
+    <input type="radio" name="role" value="admin" id="admin">
+    <label for="admin">Admin</label> <br>
+
+
+    <input type="radio" name="role" value="engneer" id="engneer">
+    <label for="engneer">Engneer</label><br>
+
+    <input type="radio" name="role" value="manager" id="manage">
+    <label for="manage">Manager</label> <br>
+    <input type="radio" name="role" value="guest" id="guest">
+    <label for="guest">Guest</label> <br><br>
+
+    <label>Single Sign-on to the following:</label><br>
+    <input type="checkbox" name="sso" value="mail"> Mail<br>
+    <input type="checkbox" name="sso" value="payroll"> Payroll<br>
+    <input type="checkbox" name="sso" value="selfservice"> Self-service<br><br>
+
+    <button type="submit">Login</button>
+    <button type="reset">Reset</button>
+ 
+    </form>
+
+   
+    
+   
+</body>
+</html>
